@@ -1,117 +1,81 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 2521 2911">
-  <!-- Generator: Adobe Illustrator 29.1.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 142)  -->
-  <defs>
-    <style>
-      .st0 {
-        opacity: .2;
-      }
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519.6152 600" width="519.6152" height="600" role="img" aria-labelledby="ttl desc">
+<title id="ttl">searcher</title>
+<desc id="desc">A round navy radar screen with rings and cross lines sits on a pale hexagon. A green sweep with a bright leading line turns over it and four green blips mark what it has found. The word searcher sits below.</desc>
+<style>
+.ring{fill:#15283D} .ring-s{stroke:#15283D}
+.field{fill:#F3F6F6} .field-s{stroke:#F3F6F6}
+.bezel{fill:#15283D} .bezel-s{stroke:#15283D}
+.screen{fill:#0A2640} .screen-s{stroke:#0A2640}
+.grid{fill:#15536F} .grid-s{stroke:#15536F}
+.sweep{fill:#134A55} .sweep-s{stroke:#134A55}
+.signal{fill:#20C997} .signal-s{stroke:#20C997}
+.glow{fill:#17806E} .glow-s{stroke:#17806E}
+.type{fill:#17B086} .type-s{stroke:#17B086}
+.nofill{fill:none} .round{stroke-linecap:round;stroke-linejoin:round}
 
-      .st0, .st1, .st2, .st3 {
-        isolation: isolate;
-      }
-
-      .st0, .st4, .st3 {
-        fill: #20c997;
-      }
-
-      .st5 {
-        fill: url(#radial-gradient);
-        stroke: #1a1a1a;
-        stroke-width: 8px;
-      }
-
-      .st1 {
-        opacity: .3;
-        stroke: #e0e0e0;
-        stroke-width: 35px;
-      }
-
-      .st1, .st6, .st7 {
-        fill: none;
-      }
-
-      .st6 {
-        stroke-linecap: round;
-        stroke-width: 10px;
-      }
-
-      .st6, .st2 {
-        stroke: #20c997;
-      }
-
-      .st2 {
-        fill: url(#linear-gradient);
-        opacity: .8;
-        stroke-width: 2px;
-      }
-
-      .st3 {
-        font-family: HelveticaNeue-Bold, 'Helvetica Neue';
-        font-size: 200px;
-        font-weight: 700;
-      }
-
-      .st7 {
-        stroke: #20809e;
-        stroke-opacity: .5;
-        stroke-width: 4px;
-      }
-
-      .st8 {
-        fill: #f8f8f8;
-        stroke: #3a3a3a;
-        stroke-width: 15px;
-      }
-    </style>
-    <radialGradient id="radial-gradient" cx="962.8" cy="1876.2" fx="962.8" fy="1876.2" r=".6" gradientTransform="translate(-1250327 2440390.8) scale(1300 -1300)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0f3a5d"/>
-      <stop offset="1" stop-color="#051628"/>
-    </radialGradient>
-    <linearGradient id="linear-gradient" x1="961.2" y1="1877.3" x2="962.2" y2="1876.3" gradientTransform="translate(-539946 1221062.4) scale(563 -650)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#41daa5" stop-opacity=".1"/>
-      <stop offset="1" stop-color="#41daa5" stop-opacity=".3"/>
-    </linearGradient>
-  </defs>
-  <path class="st8" d="M126.1,866.9v1177.1l1134.4,588.6,1134.4-588.6V866.9L1260.5,278.4,126.1,866.9Z"/>
-  <path class="st1" d="M146.1,877v1157.2l1116.7,578.6,1116.7-578.6V877L1262.8,298.4,146.1,877Z"/>
-  <circle class="st5" cx="1260" cy="1350" r="650"/>
-  <g>
-    <circle class="st7" cx="1260" cy="1350" r="520"/>
-    <circle class="st7" cx="1260" cy="1350" r="390"/>
-    <circle class="st7" cx="1260" cy="1350" r="260"/>
-    <circle class="st7" cx="1260" cy="1350" r="130"/>
-    <line class="st7" x1="1260" y1="700" x2="1260" y2="2000"/>
-    <line class="st7" x1="610" y1="1350" x2="1910" y2="1350"/>
-    <line class="st7" x1="832" y1="922" x2="1688" y2="1778"/>
-    <line class="st7" x1="832" y1="1778" x2="1688" y2="922"/>
-  </g>
-  <g>
-    <path class="st2" d="M1260,1350v-650c254.2,18.2,474.3,183.1,563,422">
-      <animateTransform accumulate="none" additive="replace" attributeName="transform" attributeType="XML" calcMode="linear" dur="6s" fill="remove" from="0 1260 1350" repeatCount="indefinite" restart="always" to="360 1260 1350" type="rotate"/>
-    </path>
-    <line class="st6" x1="1260" y1="1350" x2="1823" y2="1122">
-      <animateTransform accumulate="none" additive="replace" attributeName="transform" attributeType="XML" calcMode="linear" dur="6s" fill="remove" from="0 1260 1350" repeatCount="indefinite" restart="always" to="360 1260 1350" type="rotate"/>
-    </line>
-    <circle class="st4" cx="1260" cy="1350" r="25"/>
-  </g>
-  <g>
-    <circle class="st0" cx="1000" cy="1100" r="12">
-      <animate accumulate="none" additive="replace" attributeName="opacity" begin="1.35s" calcMode="linear" dur="6s" fill="remove" repeatCount="indefinite" restart="always" values="0.2;1;0.2"/>
-      <animate accumulate="none" additive="replace" attributeName="r" begin="1.35s" calcMode="linear" dur="6s" fill="remove" repeatCount="indefinite" restart="always" values="12;20;12"/>
-    </circle>
-    <circle class="st0" cx="1600" cy="1500" r="10">
-      <animate accumulate="none" additive="replace" attributeName="opacity" begin="4.2s" calcMode="linear" dur="6s" fill="remove" repeatCount="indefinite" restart="always" values="0.2;1;0.2"/>
-      <animate accumulate="none" additive="replace" attributeName="r" begin="4.2s" calcMode="linear" dur="6s" fill="remove" repeatCount="indefinite" restart="always" values="10;18;10"/>
-    </circle>
-    <circle class="st0" cx="1400" cy="1000" r="15">
-      <animate accumulate="none" additive="replace" attributeName="opacity" begin="0.6s" calcMode="linear" dur="6s" fill="remove" repeatCount="indefinite" restart="always" values="0.2;1;0.2"/>
-      <animate accumulate="none" additive="replace" attributeName="r" begin="0.6s" calcMode="linear" dur="6s" fill="remove" repeatCount="indefinite" restart="always" values="15;24;15"/>
-    </circle>
-    <circle class="st0" cx="900" cy="1450" r="8">
-      <animate accumulate="none" additive="replace" attributeName="opacity" begin="3s" calcMode="linear" dur="6s" fill="remove" repeatCount="indefinite" restart="always" values="0.2;1;0.2"/>
-      <animate accumulate="none" additive="replace" attributeName="r" begin="3s" calcMode="linear" dur="6s" fill="remove" repeatCount="indefinite" restart="always" values="8;16;8"/>
-    </circle>
-  </g>
-  <text class="st3" transform="translate(841.4 2300)"><tspan x="0" y="0">searcher</tspan></text>
+#sweep,#beam,#b1-glow,#b1-core,#b2-glow,#b2-core,#b3-glow,#b3-core,#b4-glow,#b4-core{animation-duration:6s;animation-timing-function:linear;animation-iteration-count:infinite;transform-box:view-box}
+#sweep,#beam{animation-name:searcher-turn;transform-origin:259.81px 276px}
+@keyframes searcher-turn{0%{transform:rotate(0deg)}5.3333%{transform:rotate(0deg)}6%{transform:rotate(0.37deg)}6.6667%{transform:rotate(1.48deg)}7.3333%{transform:rotate(3.32deg)}8%{transform:rotate(5.89deg)}8.6667%{transform:rotate(9.17deg)}9.3333%{transform:rotate(13.15deg)}10%{transform:rotate(17.83deg)}10.6667%{transform:rotate(23.16deg)}11.3333%{transform:rotate(29.14deg)}12%{transform:rotate(35.75deg)}12.6667%{transform:rotate(42.94deg)}13.3333%{transform:rotate(50.7deg)}14%{transform:rotate(58.99deg)}14.6667%{transform:rotate(67.77deg)}15.3333%{transform:rotate(77.02deg)}16%{transform:rotate(86.69deg)}16.6667%{transform:rotate(96.74deg)}17.3333%{transform:rotate(107.14deg)}18%{transform:rotate(117.83deg)}18.6667%{transform:rotate(128.79deg)}19.3333%{transform:rotate(139.95deg)}20%{transform:rotate(151.27deg)}20.6667%{transform:rotate(162.72deg)}21.3333%{transform:rotate(174.23deg)}22%{transform:rotate(185.77deg)}22.6667%{transform:rotate(197.28deg)}23.3333%{transform:rotate(208.73deg)}24%{transform:rotate(220.05deg)}24.6667%{transform:rotate(231.21deg)}25.3333%{transform:rotate(242.17deg)}26%{transform:rotate(252.86deg)}26.6667%{transform:rotate(263.26deg)}27.3333%{transform:rotate(273.31deg)}28%{transform:rotate(282.98deg)}28.6667%{transform:rotate(292.23deg)}29.3333%{transform:rotate(301.01deg)}30%{transform:rotate(309.3deg)}30.6667%{transform:rotate(317.06deg)}31.3333%{transform:rotate(324.25deg)}32%{transform:rotate(330.86deg)}32.6667%{transform:rotate(336.84deg)}33.3333%{transform:rotate(342.17deg)}34%{transform:rotate(346.85deg)}34.6667%{transform:rotate(350.83deg)}35.3333%{transform:rotate(354.11deg)}36%{transform:rotate(356.68deg)}36.6667%{transform:rotate(358.52deg)}37.3333%{transform:rotate(359.63deg)}38%{transform:rotate(360deg)}100%{transform:rotate(360deg)}}
+#b1-glow{animation-name:searcher-b1-glow;transform-origin:203.01px 221.38px}
+@keyframes searcher-b1-glow{0%{transform:scale(1)}24.5633%{transform:scale(1)}25.23%{transform:scale(1.39)}25.8967%{transform:scale(1.62)}26.5633%{transform:scale(1.7)}27.23%{transform:scale(1.69)}27.8967%{transform:scale(1.65)}28.5633%{transform:scale(1.6)}29.23%{transform:scale(1.52)}29.8967%{transform:scale(1.44)}30.5633%{transform:scale(1.35)}31.23%{transform:scale(1.26)}31.8967%{transform:scale(1.17)}32.5633%{transform:scale(1.1)}33.23%{transform:scale(1.05)}33.8967%{transform:scale(1.01)}34.5633%{transform:scale(1)}100%{transform:scale(1)}}
+#b1-core{animation-name:searcher-b1-core;transform-origin:203.01px 221.38px}
+@keyframes searcher-b1-core{0%{transform:scale(1)}24.5633%{transform:scale(1)}25.23%{transform:scale(1.8)}25.8967%{transform:scale(2.28)}26.5633%{transform:scale(2.44)}27.23%{transform:scale(2.42)}27.8967%{transform:scale(2.35)}28.5633%{transform:scale(2.23)}29.23%{transform:scale(2.08)}29.8967%{transform:scale(1.91)}30.5633%{transform:scale(1.72)}31.23%{transform:scale(1.53)}31.8967%{transform:scale(1.36)}32.5633%{transform:scale(1.21)}33.23%{transform:scale(1.1)}33.8967%{transform:scale(1.02)}34.5633%{transform:scale(1)}100%{transform:scale(1)}}
+#b2-glow{animation-name:searcher-b2-glow;transform-origin:334.08px 308.77px}
+@keyframes searcher-b2-glow{0%{transform:scale(1)}11.9183%{transform:scale(1)}12.585%{transform:scale(1.39)}13.2517%{transform:scale(1.62)}13.9183%{transform:scale(1.7)}14.585%{transform:scale(1.69)}15.2517%{transform:scale(1.65)}15.9183%{transform:scale(1.6)}16.585%{transform:scale(1.53)}17.2517%{transform:scale(1.44)}17.9183%{transform:scale(1.35)}18.585%{transform:scale(1.26)}19.2517%{transform:scale(1.18)}19.9183%{transform:scale(1.1)}20.585%{transform:scale(1.05)}21.2517%{transform:scale(1.01)}21.9183%{transform:scale(1)}100%{transform:scale(1)}}
+#b2-core{animation-name:searcher-b2-core;transform-origin:334.08px 308.77px}
+@keyframes searcher-b2-core{0%{transform:scale(1)}11.9183%{transform:scale(1)}12.585%{transform:scale(1.87)}13.2517%{transform:scale(2.4)}13.9183%{transform:scale(2.57)}14.585%{transform:scale(2.55)}15.2517%{transform:scale(2.47)}15.9183%{transform:scale(2.34)}16.585%{transform:scale(2.18)}17.2517%{transform:scale(1.99)}17.9183%{transform:scale(1.79)}18.585%{transform:scale(1.58)}19.2517%{transform:scale(1.39)}19.9183%{transform:scale(1.23)}20.585%{transform:scale(1.11)}21.2517%{transform:scale(1.03)}21.9183%{transform:scale(1)}100%{transform:scale(1)}}
+#b3-glow{animation-name:searcher-b3-glow;transform-origin:290.39px 199.54px}
+@keyframes searcher-b3-glow{0%{transform:scale(1)}29.38%{transform:scale(1)}30.0467%{transform:scale(1.39)}30.7133%{transform:scale(1.62)}31.38%{transform:scale(1.7)}32.0467%{transform:scale(1.69)}32.7133%{transform:scale(1.65)}33.38%{transform:scale(1.6)}34.0467%{transform:scale(1.53)}34.7133%{transform:scale(1.44)}35.38%{transform:scale(1.35)}36.0467%{transform:scale(1.26)}36.7133%{transform:scale(1.18)}37.38%{transform:scale(1.1)}38.0467%{transform:scale(1.05)}38.7133%{transform:scale(1.01)}39.38%{transform:scale(1)}100%{transform:scale(1)}}
+#b3-core{animation-name:searcher-b3-core;transform-origin:290.39px 199.54px}
+@keyframes searcher-b3-core{0%{transform:scale(1)}29.38%{transform:scale(1)}30.0467%{transform:scale(1.75)}30.7133%{transform:scale(2.2)}31.38%{transform:scale(2.34)}32.0467%{transform:scale(2.32)}32.7133%{transform:scale(2.25)}33.38%{transform:scale(2.15)}34.0467%{transform:scale(2.01)}34.7133%{transform:scale(1.85)}35.38%{transform:scale(1.67)}36.0467%{transform:scale(1.5)}36.7133%{transform:scale(1.34)}37.38%{transform:scale(1.2)}38.0467%{transform:scale(1.09)}38.7133%{transform:scale(1.02)}39.38%{transform:scale(1)}100%{transform:scale(1)}}
+#b4-glow{animation-name:searcher-b4-glow;transform-origin:181.16px 297.85px}
+@keyframes searcher-b4-glow{0%{transform:scale(1)}21.0417%{transform:scale(1)}21.7083%{transform:scale(1.39)}22.375%{transform:scale(1.62)}23.0417%{transform:scale(1.7)}23.7083%{transform:scale(1.69)}24.375%{transform:scale(1.65)}25.0417%{transform:scale(1.6)}25.7083%{transform:scale(1.52)}26.375%{transform:scale(1.44)}27.0417%{transform:scale(1.35)}27.7083%{transform:scale(1.26)}28.375%{transform:scale(1.17)}29.0417%{transform:scale(1.1)}29.7083%{transform:scale(1.05)}30.375%{transform:scale(1.01)}31.0417%{transform:scale(1)}100%{transform:scale(1)}}
+#b4-core{animation-name:searcher-b4-core;transform-origin:181.16px 297.85px}
+@keyframes searcher-b4-core{0%{transform:scale(1)}21.0417%{transform:scale(1)}21.7083%{transform:scale(1.94)}22.375%{transform:scale(2.5)}23.0417%{transform:scale(2.69)}23.7083%{transform:scale(2.66)}24.375%{transform:scale(2.58)}25.0417%{transform:scale(2.44)}25.7083%{transform:scale(2.27)}26.375%{transform:scale(2.06)}27.0417%{transform:scale(1.84)}27.7083%{transform:scale(1.63)}28.375%{transform:scale(1.42)}29.0417%{transform:scale(1.25)}29.7083%{transform:scale(1.11)}30.375%{transform:scale(1.03)}31.0417%{transform:scale(1)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<clipPath id="hexclip"><path d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z"/></clipPath>
+<g clip-path="url(#hexclip)">
+<path class="field" d="M259.81 10.39 L510.62 155.2 L510.62 444.8 L259.81 589.61 L9 444.8 L9 155.2 Z"/>
+<path class="ring" fill-rule="evenodd" d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z M259.81 20.78 L501.62 160.39 L501.62 439.61 L259.81 579.22 L18 439.61 L18 160.39 Z"/>
+<circle class="bezel" cx="259.81" cy="276" r="150"/>
+<circle class="screen" cx="259.81" cy="276" r="142"/>
+<g id="sweep">
+<path class="sweep" d="M259.81 276 L259.81 134 C288.1 134 315.75 142.45 339.21 158.28 C362.67 174.1 380.87 196.57 391.47 222.81 Z"/>
+</g>
+<circle class="nofill grid-s" stroke-width="2.5" cx="259.81" cy="276" r="28.4"/>
+<circle class="nofill grid-s" stroke-width="2.5" cx="259.81" cy="276" r="56.8"/>
+<circle class="nofill grid-s" stroke-width="2.5" cx="259.81" cy="276" r="85.2"/>
+<circle class="nofill grid-s" stroke-width="2.5" cx="259.81" cy="276" r="113.6"/>
+<path class="nofill grid-s" stroke-width="2.5" d="M259.81 134 L259.81 418 M360.22 175.59 L159.4 376.41 M401.81 276 L117.81 276 M360.22 376.41 L159.4 175.59"/>
+<g id="beam">
+<path class="nofill signal-s round" stroke-width="6" d="M259.81 276 L388.69 223.93"/>
+</g>
+<circle class="signal" cx="259.81" cy="276" r="7"/>
+<g id="b1-glow">
+<path class="glow" d="M212.51 221.38 C212.51 226.63 208.25 230.88 203.01 230.88 C197.76 230.88 193.51 226.63 193.51 221.38 C193.51 216.14 197.76 211.88 203.01 211.88 C208.25 211.88 212.51 216.14 212.51 221.38 Z"/>
+</g>
+<g id="b1-core">
+<path class="signal" d="M209.01 221.38 C209.01 224.7 206.32 227.38 203.01 227.38 C199.69 227.38 197.01 224.7 197.01 221.38 C197.01 218.07 199.69 215.38 203.01 215.38 C206.32 215.38 209.01 218.07 209.01 221.38 Z"/>
+</g>
+<g id="b2-glow">
+<path class="glow" d="M342.68 308.77 C342.68 313.52 338.83 317.37 334.08 317.37 C329.33 317.37 325.48 313.52 325.48 308.77 C325.48 304.02 329.33 300.17 334.08 300.17 C338.83 300.17 342.68 304.02 342.68 308.77 Z"/>
+</g>
+<g id="b2-core">
+<path class="signal" d="M339.18 308.77 C339.18 311.59 336.9 313.87 334.08 313.87 C331.27 313.87 328.98 311.59 328.98 308.77 C328.98 305.95 331.27 303.67 334.08 303.67 C336.9 303.67 339.18 305.95 339.18 308.77 Z"/>
+</g>
+<g id="b3-glow">
+<path class="glow" d="M300.79 199.54 C300.79 205.28 296.14 209.94 290.39 209.94 C284.65 209.94 279.99 205.28 279.99 199.54 C279.99 193.79 284.65 189.14 290.39 189.14 C296.14 189.14 300.79 193.79 300.79 199.54 Z"/>
+</g>
+<g id="b3-core">
+<path class="signal" d="M297.29 199.54 C297.29 203.35 294.2 206.44 290.39 206.44 C286.58 206.44 283.49 203.35 283.49 199.54 C283.49 195.73 286.58 192.64 290.39 192.64 C294.2 192.64 297.29 195.73 297.29 199.54 Z"/>
+</g>
+<g id="b4-glow">
+<path class="glow" d="M189.16 297.85 C189.16 302.26 185.58 305.85 181.16 305.85 C176.74 305.85 173.16 302.26 173.16 297.85 C173.16 293.43 176.74 289.85 181.16 289.85 C185.58 289.85 189.16 293.43 189.16 297.85 Z"/>
+</g>
+<g id="b4-core">
+<path class="signal" d="M185.66 297.85 C185.66 300.33 183.65 302.35 181.16 302.35 C178.68 302.35 176.66 300.33 176.66 297.85 C176.66 295.36 178.68 293.35 181.16 293.35 C183.65 293.35 185.66 295.36 185.66 297.85 Z"/>
+</g>
+<path id="wordmark" class="type" d="M168.41 486.7 Q166.17 486.7 164 486.1 Q161.84 485.5 159.97 484.48 Q158.1 483.46 156.81 482.12 L161.54 477.29 Q162.73 478.53 164.4 479.23 Q166.07 479.93 167.96 479.93 Q169.05 479.93 169.63 479.63 Q170.2 479.33 170.2 478.78 Q170.2 477.99 169.38 477.56 Q168.56 477.14 167.24 476.82 Q165.92 476.49 164.47 476.02 Q163.03 475.55 161.69 474.75 Q160.34 473.95 159.52 472.51 Q158.7 471.07 158.7 468.83 Q158.7 466.49 159.97 464.72 Q161.24 462.95 163.53 461.93 Q165.82 460.91 168.9 460.91 Q172.04 460.91 174.88 461.98 Q177.72 463.05 179.46 465.19 L174.68 470.02 Q173.48 468.68 172.04 468.15 Q170.6 467.63 169.4 467.63 Q168.26 467.63 167.76 467.95 Q167.26 468.28 167.26 468.83 Q167.26 469.47 168.08 469.87 Q168.9 470.27 170.22 470.59 Q171.54 470.92 172.96 471.41 Q174.38 471.91 175.7 472.78 Q177.02 473.65 177.84 475.1 Q178.66 476.54 178.66 478.83 Q178.66 482.47 175.87 484.58 Q173.09 486.7 168.41 486.7 Z M194.89 486.55 Q190.81 486.55 187.67 484.93 Q184.54 483.31 182.74 480.42 Q180.95 477.54 180.95 473.8 Q180.95 470.12 182.69 467.26 Q184.44 464.39 187.45 462.73 Q190.46 461.06 194.24 461.06 Q197.93 461.06 200.79 462.63 Q203.65 464.2 205.27 466.96 Q206.89 469.72 206.89 473.26 Q206.89 474 206.81 474.77 Q206.74 475.55 206.49 476.54 L185.03 476.64 L185.03 471.07 L203.06 470.92 L199.17 473.36 Q199.12 471.31 198.58 469.99 Q198.03 468.68 196.98 467.98 Q195.94 467.28 194.34 467.28 Q192.7 467.28 191.51 468.08 Q190.31 468.87 189.66 470.32 Q189.02 471.76 189.02 473.8 Q189.02 475.89 189.71 477.36 Q190.41 478.83 191.71 479.58 Q193 480.32 194.89 480.32 Q196.68 480.32 198.05 479.73 Q199.42 479.13 200.52 477.89 L205.05 482.42 Q203.25 484.46 200.69 485.5 Q198.13 486.55 194.89 486.55 Z M220.33 486.5 Q216.94 486.5 214.31 484.86 Q211.67 483.21 210.17 480.35 Q208.68 477.49 208.68 473.85 Q208.68 470.17 210.17 467.28 Q211.67 464.39 214.31 462.78 Q216.94 461.16 220.33 461.16 Q222.62 461.16 224.51 461.98 Q226.4 462.8 227.62 464.29 Q228.84 465.79 229.09 467.68 L229.09 479.93 Q228.84 481.87 227.62 483.34 Q226.4 484.81 224.51 485.65 Q222.62 486.5 220.33 486.5 Z M222.17 478.78 Q224.31 478.78 225.63 477.39 Q226.95 475.99 226.95 473.8 Q226.95 472.36 226.35 471.26 Q225.76 470.17 224.69 469.52 Q223.62 468.87 222.22 468.87 Q220.83 468.87 219.76 469.52 Q218.69 470.17 218.06 471.29 Q217.44 472.41 217.44 473.8 Q217.44 475.25 218.04 476.37 Q218.64 477.49 219.73 478.13 Q220.83 478.78 222.17 478.78 Z M226.6 486 L226.6 479.48 L227.85 473.5 L226.6 467.63 L226.6 461.66 L235.12 461.66 L235.12 486 Z M240.19 486 L240.19 461.66 L248.86 461.66 L248.86 486 Z M248.86 472.76 L244.97 469.47 Q246.42 465.34 248.81 463.25 Q251.2 461.16 255.03 461.16 Q256.77 461.16 258.04 461.61 Q259.31 462.05 260.21 463 L255.18 469.72 Q254.78 469.27 254.06 469 Q253.34 468.73 252.44 468.73 Q250.75 468.73 249.8 469.75 Q248.86 470.77 248.86 472.76 Z M273.3 486.55 Q269.42 486.55 266.3 484.9 Q263.19 483.26 261.4 480.37 Q259.61 477.49 259.61 473.85 Q259.61 470.17 261.43 467.28 Q263.24 464.39 266.35 462.73 Q269.47 461.06 273.4 461.06 Q276.24 461.06 278.58 462 Q280.92 462.95 282.86 464.84 L277.38 470.32 Q276.63 469.57 275.66 469.2 Q274.69 468.83 273.4 468.83 Q272 468.83 270.88 469.45 Q269.76 470.07 269.09 471.16 Q268.42 472.26 268.42 473.8 Q268.42 475.3 269.09 476.42 Q269.76 477.54 270.88 478.18 Q272 478.83 273.4 478.83 Q274.79 478.83 275.79 478.38 Q276.78 477.94 277.53 477.09 L283.06 482.57 Q281.01 484.56 278.65 485.55 Q276.29 486.55 273.3 486.55 Z M301.97 486 L301.97 472.26 Q301.97 470.57 300.98 469.6 Q299.98 468.63 298.44 468.63 Q297.39 468.63 296.57 469.07 Q295.75 469.52 295.3 470.32 Q294.85 471.12 294.85 472.26 L291.47 470.67 Q291.47 467.73 292.69 465.61 Q293.91 463.5 296.05 462.33 Q298.19 461.16 301.03 461.16 Q303.96 461.16 306.13 462.33 Q308.3 463.5 309.47 465.54 Q310.64 467.58 310.64 470.27 L310.64 486 Z M286.19 486 L286.19 449.71 L294.85 449.71 L294.85 486 Z M327.51 486.55 Q323.43 486.55 320.29 484.93 Q317.16 483.31 315.36 480.42 Q313.57 477.54 313.57 473.8 Q313.57 470.12 315.32 467.26 Q317.06 464.39 320.07 462.73 Q323.08 461.06 326.86 461.06 Q330.55 461.06 333.41 462.63 Q336.27 464.2 337.89 466.96 Q339.51 469.72 339.51 473.26 Q339.51 474 339.43 474.77 Q339.36 475.55 339.11 476.54 L317.65 476.64 L317.65 471.07 L335.68 470.92 L331.79 473.36 Q331.74 471.31 331.2 469.99 Q330.65 468.68 329.6 467.98 Q328.56 467.28 326.96 467.28 Q325.32 467.28 324.13 468.08 Q322.93 468.87 322.28 470.32 Q321.64 471.76 321.64 473.8 Q321.64 475.89 322.33 477.36 Q323.03 478.83 324.33 479.58 Q325.62 480.32 327.51 480.32 Q329.3 480.32 330.67 479.73 Q332.04 479.13 333.14 477.89 L337.67 482.42 Q335.88 484.46 333.31 485.5 Q330.75 486.55 327.51 486.55 Z M342.8 486 L342.8 461.66 L351.46 461.66 L351.46 486 Z M351.46 472.76 L347.57 469.47 Q349.02 465.34 351.41 463.25 Q353.8 461.16 357.63 461.16 Q359.37 461.16 360.64 461.61 Q361.91 462.05 362.81 463 L357.78 469.72 Q357.38 469.27 356.66 469 Q355.94 468.73 355.04 468.73 Q353.35 468.73 352.4 469.75 Q351.46 470.77 351.46 472.76 Z"/>
+</g>
 </svg>
