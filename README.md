@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# searcher <a href="https://r-pkg.thecoatlessprofessor.com/searcher/" alt="searcher"><img src="man/figures/searcher-animated-logo.svg" width="170" align="right" alt="A hexagonal logo for searcher"/></a>
+# searcher <a href="https://r-pkg.thecoatlessprofessor.com/searcher/" alt="searcher"><picture><source media="(prefers-color-scheme: dark)" srcset="man/figures/searcher-animated-logo-dark.svg"><img src="man/figures/searcher-animated-logo.svg" width="170" align="right" alt="A hexagonal logo for searcher"/></picture></a>
 
 <!-- badges: start -->
 

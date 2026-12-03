@@ -12,7 +12,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# searcher <a href="https://r-pkg.thecoatlessprofessor.com/searcher/" alt="searcher"><img src="man/figures/searcher-animated-logo.svg" width="170" align="right" alt="A hexagonal logo for searcher"/></a>
+# searcher <a href="https://r-pkg.thecoatlessprofessor.com/searcher/" alt="searcher"><picture><source media="(prefers-color-scheme: dark)" srcset="man/figures/searcher-animated-logo-dark.svg"><img src="man/figures/searcher-animated-logo.svg" width="170" align="right" alt="A hexagonal logo for searcher"/></picture></a>
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/coatless-rpkg/searcher/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/coatless-rpkg/searcher/actions/workflows/R-CMD-check.yaml)
